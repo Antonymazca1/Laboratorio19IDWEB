@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Laboratorio 19</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Laboratorio 19</h1>
+  <p>API usada: <code>https://pokeapi.co/api/v2/pokemon/</code></p>
+
+  <!-- 3. Pide al usuario un ID de Pokémon y muestra en consola su name -->
+  <section id="ej3">
+    <h2>3. Pedir ID de Pokémon y mostrar nombre en consola</h2>
+    <input type="number" id="inputIdNombre" placeholder="ID de Pokémon" />
+    <button id="btnNombrePorId">Obtener nombre</button>
+    <p>Revisa la consola del navegador (F12 &gt; Console).</p>
+  </section>
+
+  <!-- 4. Usa .then para obtener altura y peso de Pikachu -->
+  <section id="ej4">
+    <h2>4. Altura y peso de Pikachu usando .then</h2>
+    <button id="btnPikachuThen">Mostrar en consola</button>
+  </section>
+
+  <!-- 5. Usa async/await para obtener altura y peso de Pikachu -->
+  <section id="ej5">
+    <h2>5. Altura y peso de Pikachu usando async/await</h2>
+    <button id="btnPikachuAsync">Mostrar en consola</button>
+  </section>
+
+  <!-- 6. Muestra en consola la URL de sprites.front_default de Charizard -->
+  <section id="ej6">
+    <h2>6. URL de <code>sprites.front_default</code> de Charizard</h2>
+    <button id="btnCharizardSprite">Mostrar en consola</button>
+  </section>
+
+  <!-- 7. Listar los primeros 20 Pokémon -->
+  <section id="ej7">
+    <h2>7. Listar los primeros 20 Pokémon</h2>
+    <button id="btnListar20">Listar en HTML</button>
+    <ul id="lista20"></ul>
+  </section>
+
+  <!-- 8. Obtener un Pokémon aleatorio -->
+  <section id="ej8">
+    <h2>8. Obtener un Pokémon aleatorio (1 - 898)</h2>
+    <button id="btnRandom">Mostrar Pokémon aleatorio</button>
+    <div id="pokemonRandom"></div>
+  </section>
+
+  <!-- 9. Buscador visual con HTML + JS -->
+  <section id="ej9">
+    <h2>9. Buscador visual por ID</h2>
+    <input type="number" id="inputBuscadorId" placeholder="ID de Pokémon" />
+    <button id="btnBuscarVisual">Buscar</button>
+    <div id="resultadoBuscador"></div>
+  </section>
+
+  <!-- 10. Al cargar, mostrar Pokémon 1 al 10 -->
+  <section id="ej10">
+    <h2>10. Pokémon del 1 al 10 (Nombre, imagen e ID)</h2>
+    <div id="contenedor1a10" class="tarjetas"></div>
+  </section>
+
+  <!-- 11. Crear programa donde el usuario escriba nombre o ID y muestre tipos -->
+  <section id="ej11">
+    <h2>11. Buscar por nombre o ID y mostrar tipos</h2>
+    <input type="text" id="inputNombreTipo" placeholder="Nombre o ID (ej: charizard)" />
+    <button id="btnBuscarTipo">Buscar tipos</button>
+    <div id="resultadoTipos"></div>
+  </section>
+
+  <!-- 12. Mostrar estadísticas base de un Pokémon (por consola) -->
+  <section id="ej12">
+    <h2>12. Mostrar estadísticas base de un Pokémon (por consola)</h2>
+    <input type="text" id="inputStats12" placeholder="Nombre o ID" />
+    <button id="btnBuscarStats12">Mostrar stats en consola</button>
+    <p>Revisa la consola del navegador (F12 &gt; Console).</p>
+  </section>
+
+  <!-- 13. HTML que muestre stats en tabla -->
+  <section id="ej13">
+    <h2>13. Mostrar stats de un Pokémon en una tabla (HTML)</h2>
+    <input type="text" id="inputStats13" placeholder="Nombre o ID" />
+    <button id="btnBuscarStats13">Mostrar stats en HTML</button>
+    <div id="resultadoStats13"></div>
+  </section>
+
+  <!-- 14. App web que muestre información básica de 12 Pokémon con navegación -->
+  <section id="ej14">
+    <h2>14. Galería paginada de Pokémon (IDs 1 al 12, 3 por vista)</h2>
+    <div>
+      <button id="btnAnterior">Anterior</button>
+      <button id="btnSiguiente">Siguiente</button>
+    </div>
+    <p>Vista actual: <span id="spanPagina">1</span></p>
+    <div id="contenedor1a12" class="tarjetas"></div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>

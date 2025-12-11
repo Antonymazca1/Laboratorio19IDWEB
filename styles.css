@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f5f5f5;
+}
+
+h1 {
+  text-align: center;
+}
+
+section {
+  background: #ffffff;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tarjeta {
+  background: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  width: 150px;
+  text-align: center;
+}
+
+.tarjeta img {
+  max-width: 120px;
+  image-rendering: pixelated;
+}
+
+.pokemon-detalle {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.pokemon-detalle img {
+  max-width: 120px;
+  image-rendering: pixelated;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 400px;
+}
+
+table, th, td {
+  border: 1px solid #999;
+}
+
+th, td {
+  padding: 5px;
+  text-align: left;
+}
+
+button {
+  cursor: pointer;
+}
+
+input {
+  padding: 4px 6px;
+  margin-right: 4px;
+}
